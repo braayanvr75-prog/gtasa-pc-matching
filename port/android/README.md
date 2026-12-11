@@ -511,3 +511,4 @@ Andreas 1.0 decompilation. It runs the game, plays sound, supports a
 PlayStation-style touch pad and physical controllers, and loads loose-file
 mods. It does **not** run `.asi` or CLEO plugins, and it is not a commercial
 product. Back up your saves, read the limitations, and have fun.
+yes
